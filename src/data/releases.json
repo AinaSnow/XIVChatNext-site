@@ -1,5 +1,13 @@
 [
   {
+    "tag": "desktop-1.6.2",
+    "name": "XIVChat Next Desktop 1.6.2",
+    "date": "2026-10-19",
+    "page": "https://github.com/AinaSnow/XIVChatNext/releases/tag/desktop-1.6.2",
+    "zh": "<ul>\n<li><strong>自由复制，跨多条消息复制</strong>：会话和频道标题栏新增复制图标的开关（小窗菜单中为“自由复制”）。打开后当前聊天以纯文本显示，每条已加载的消息一行（<code>时间 [频道] 发送者: 内容</code>），可以任意拖选或 Ctrl+A 全选，再按 Ctrl+C 复制；再点一下切回正常显示。新消息在关闭自由复制后显示。主播模式下同样隐藏名字，切换主播模式会自动关闭自由复制。</li>\n</ul>\n<h4>下载与升级</h4>\n<ul>\n<li><strong>已安装的客户端</strong>：在“设置 → 更新”中点“下载并更新”即可，客户端会自动以新版本重新启动。</li>\n<li>新安装：下载 <code>XIVChatNext-win-Setup.exe</code> 运行；或下载免安装版 <code>XIVChatNext-Desktop-v1.6.2-win-x64.zip</code>，解压到新文件夹后运行 <code>XIVChat Desktop.exe</code>。</li>\n<li><strong>插件无需更新</strong>，继续使用 1.8.0；中继也无需更新。</li>\n<li><code>XIVChatNext-1.6.2-full.nupkg</code>、<code>releases.win.json</code>、<code>assets.win.json</code>、<code>RELEASES</code> 是安装版自动更新使用的文件，无需手动下载。</li>\n</ul>\n<p>验证：157 项核心/存储、35 项更新、130 项 Windows 窗口检查通过；用户完成预览包测试并确认可发布。发布包由发布提交重新构建（仅版本号与文档不同），校验值见 <code>SHA256SUMS.txt</code>。</p>\n",
+    "en": "<ul>\n<li><strong>Free copy across messages</strong>: a toggle with a copy icon in conversation and channel headers (<strong>Free copy</strong> in popout menus) shows the chat as plain text, one <code>time [channel] sender: message</code> line per loaded message. Drag across any range or press Ctrl+A, then Ctrl+C; toggle again to return. New messages appear once free copy is off. Streamer mode hides names here too, and changing streamer mode turns free copy off.</li>\n</ul>\n<p>Installed clients update from <strong>Settings → Updates → Download and install</strong>. For a new installation, run <code>XIVChatNext-win-Setup.exe</code>, or extract the portable <code>XIVChatNext-Desktop-v1.6.2-win-x64.zip</code> into a new folder. The plugin stays at 1.8.0 and the relay is unchanged. The <code>.nupkg</code>, <code>releases.win.json</code>, <code>assets.win.json</code> and <code>RELEASES</code> files are used by installed clients to update.</p>\n<p>Validation: 157 core/storage, 35 update and 130 Windows UI checks passed, followed by user-confirmed testing of the preview package. Release packages were rebuilt from the release commit (version numbers and documentation only); checksums are included in <code>SHA256SUMS.txt</code>.</p>\n"
+  },
+  {
     "tag": "1.8.0",
     "name": "Plugin 1.8.0 · Desktop 1.6.0",
     "date": "2026-10-15",
