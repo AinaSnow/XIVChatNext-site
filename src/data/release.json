@@ -1,23 +1,23 @@
 {
   "desktop": {
-    "version": "1.6.2",
-    "tag": "desktop-1.6.2",
-    "asset": "XIVChatNext-Desktop-v1.6.2-win-x64.zip",
-    "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/desktop-1.6.2/XIVChatNext-Desktop-v1.6.2-win-x64.zip",
-    "sha256": "b211c7820dc361f4c99f70fb19b1a143a8bbdba05743a1d4fafd911c13055023",
-    "size": 76550023,
+    "version": "1.7.0",
+    "tag": "1.9.0",
+    "asset": "XIVChatNext-Desktop-v1.7.0-win-x64.zip",
+    "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/1.9.0/XIVChatNext-Desktop-v1.7.0-win-x64.zip",
+    "sha256": "744e5f54ef0883a70f0a1bf641c763bab85e7e2ffa1275101ba0fee6bff64142",
+    "size": 76788834,
     "installer": {
       "asset": "XIVChatNext-win-Setup.exe",
-      "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/desktop-1.6.2/XIVChatNext-win-Setup.exe",
-      "sha256": "405c8c85e4cb61cbe55d0449c00abf1b0830a96440b0c247db69d606a08f866d",
-      "size": 86516711
+      "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/1.9.0/XIVChatNext-win-Setup.exe",
+      "sha256": "2f88183d0a4d5d8b99c11a909d5cbcbb10c95b673b3fe2dffa9e82fb97ab9db2",
+      "size": 86755633
     }
   },
   "plugin": {
-    "version": "1.8.0",
-    "tag": "1.8.0",
-    "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/1.8.0/latest.zip",
-    "sha256": "515bc429c07b92f8b350dbcfa3a141ab18234448f98d5c9bd9a30a970e40138f",
-    "size": 987726
+    "version": "1.9.0",
+    "tag": "1.9.0",
+    "url": "https://github.com/AinaSnow/XIVChatNext/releases/download/1.9.0/latest.zip",
+    "sha256": "4955277f583e3fd36d6e30d4e90473401b1d88d80c04b5f3a0afa874622165eb",
+    "size": 923367
   }
 }
